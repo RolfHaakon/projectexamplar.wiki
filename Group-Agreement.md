@@ -17,7 +17,7 @@ _(Note here anyone who was away for this first prac/meeting.)_
 **What preferred methods of communication has your team decided on?**   
 
 _(You must have a plan for communicating regularly and effectively.)_
-* We've decided on Whatsapp for our preferred group communication.
+* We've decided on Whatsapp for our preferred group communication, and have created a group to discuss over meeting schedules, project contents, etc...
 
 
 ***
