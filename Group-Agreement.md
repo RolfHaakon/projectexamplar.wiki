@@ -47,4 +47,3 @@ _(List each team member's name with their currently anticipated role within the 
 * What challenges do you see for this collaboration?
 
 
-
