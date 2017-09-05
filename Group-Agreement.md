@@ -20,7 +20,7 @@ _(Note here anyone who was away for this first prac/meeting.)_
 ***
 What preferred methods of communication has your team decided on?
 _(You must have a plan for communicating regularly and effectively.)_
-* We've decided on 
+* We've decided on Whatsapp for our preferred group communication.
 
 
 ***
@@ -31,7 +31,7 @@ _(When and where are you going to meet outside prac time? weekly, twice a week..
 
 ***
 What should a team member do if a planned meeting can’t be attended due to unforeseen circumstances?
-
+*If a team member cannot attend a scheduled meeting, He/She should inform the other members as early as possible and ask for an update on the project tasks. 
 
 
 ***
