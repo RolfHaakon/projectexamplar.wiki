@@ -20,7 +20,7 @@ _(Note here anyone who was away for this first prac/meeting.)_
 ***
 What preferred methods of communication has your team decided on?
 _(You must have a plan for communicating regularly and effectively.)_
-
+* We've decided on 
 
 
 ***
