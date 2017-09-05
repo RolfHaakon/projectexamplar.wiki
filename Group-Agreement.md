@@ -31,7 +31,7 @@ _(When and where are you going to meet outside prac time? weekly, twice a week..
 
 ***
 What should a team member do if a planned meeting can’t be attended due to unforeseen circumstances?
-*If a team member cannot attend a scheduled meeting, He/She should inform the other members as early as possible and ask for an update on the project tasks. 
+* If a team member cannot attend a scheduled meeting, He/She should inform the other members as early as possible and ask for an update on the project tasks. 
 
 
 ***
