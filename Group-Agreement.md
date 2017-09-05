@@ -22,8 +22,7 @@ _(You must have a plan for communicating regularly and effectively.)_
 What are your meeting arrangements?
 _(When and where are you going to meet outside prac time? weekly, twice a week... in the labs, at a team member's home, etc.)_   
 
-We will meet twice a week, during Tuesday's practical session and on Wednesday.   
-Meeting sessions will be held in JCU Singapore campus.
+We will meet twice a week, during Tuesday's practical session and on Wednesday. Meeting sessions will be held in JCU Singapore campus Student Hub.
 
 
 
