@@ -9,7 +9,8 @@ List the names, contact detalis and GitHub usernames of each member of your team
 _(Note here anyone who was away for this first prac/meeting.)_  
 
 
-* Toh Tse-Chuan Renard, 8272 7276, Renard-Toh  
+* Toh Tse-Chuan Renard, 8272 7276, Renard-Toh
+* Rolf Haakon Rokseth, 8248 5904, RolfHaakon
 
 
 
