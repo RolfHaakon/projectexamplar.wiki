@@ -20,7 +20,8 @@ _(You must have a plan for communicating regularly and effectively.)_
 
 ***
 What are your meeting arrangements?
-_(When and where are you going to meet outside prac time? weekly, twice a week... in the labs, at a team member's home, etc.)_
+_(When and where are you going to meet outside prac time? weekly, twice a week... in the labs, at a team member's home, etc.)_   
+
 We will meet twice a week, during Tuesday's practical session and on Wednesday.   
 Meeting sessions will be held in JCU Singapore campus.
 
@@ -48,4 +49,6 @@ _(List each team member's name with their currently anticipated role within the 
 ***
 What challenges do you see for this collaboration?   
 * Conflicting ideas for the website, when one member wishes his/her idea to be implemented as he/she thinks it's the best. We will require the member to explain the rationale behind his/her idea to the other members. After an explanation, if some members are still unconvinced, there will be a vote for whose idea to be implemented.   
+
+
 In the case of equal votes, th
