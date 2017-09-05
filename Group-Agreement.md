@@ -5,45 +5,46 @@ Some questions require you to think carefully, discuss options and make a plan.
 
 (Copy these questions into your wiki as headings and complete the answers below each one.)
 ***
-* List the names, contact detalis and GitHub usernames of each member of your team. 
-_(Note here anyone who was away for this first prac/meeting.)_
+List the names, contact detalis and GitHub usernames of each member of your team. 
+_(Note here anyone who was away for this first prac/meeting.)_  
 
 
-Toh Tse-Chuan Renard, 8272 7276, Renard-Toh
+* Toh Tse-Chuan Renard, 8272 7276, Renard-Toh  
+
 
 
 
 
 ***
-* What preferred methods of communication has your team decided on?
+What preferred methods of communication has your team decided on?
 _(You must have a plan for communicating regularly and effectively.)_
 
 
 
 ***
-* What are your meeting arrangements?
+What are your meeting arrangements?
 _(When and where are you going to meet outside prac time? weekly, twice a week... in the labs, at a team member's home, etc.)_
 
 
 
 ***
-* What should a team member do if a planned meeting can’t be attended due to unforeseen circumstances?
+What should a team member do if a planned meeting can’t be attended due to unforeseen circumstances?
 
 
 
 ***
-* What arrangements have you agreed on for what to do if a team member is not working effectively? 
+What arrangements have you agreed on for what to do if a team member is not working effectively? 
 _(E.g. if a member does not attend meetings, does not respond to communication attempts or does not complete assigned work.)_
 
 
 
 ***
-* What can each team member contribute to the project?
+What can each team member contribute to the project?
 _(List each team member's name with their currently anticipated role within the team.)_
 
 
 
 ***
-* What challenges do you see for this collaboration?
+What challenges do you see for this collaboration?
 
 
