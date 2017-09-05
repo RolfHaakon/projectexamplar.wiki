@@ -7,15 +7,10 @@ Some questions require you to think carefully, discuss options and make a plan.
 ***
 List the names, contact detalis and GitHub usernames of each member of your team. 
 _(Note here anyone who was away for this first prac/meeting.)_  
-
-
 * Toh Tse-Chuan Renard, 8272 7276, Renard-Toh
 * Rolf Haakon Rokseth, 8248 5904, RolfHaakon
 * Arvin kosasih, 9056 9228, DBlackfox
 * Ong Zhen Hui, 9651 5699, xKyousou
-
-
-
 
 ***
 What preferred methods of communication has your team decided on?
@@ -26,18 +21,21 @@ _(You must have a plan for communicating regularly and effectively.)_
 ***
 What are your meeting arrangements?
 _(When and where are you going to meet outside prac time? weekly, twice a week... in the labs, at a team member's home, etc.)_
+We will meet twice a week, during Tuesday's practical session and on Wednesday.   
+Meeting sessions will be held in JCU Singapore campus.
 
 
 
 ***
 What should a team member do if a planned meeting can’t be attended due to unforeseen circumstances?
-* If a team member cannot attend a scheduled meeting, He/She should inform the other members as early as possible and ask for an update on the project tasks. 
+* If a team member cannot attend a scheduled meeting, he/she should inform the other members as early as possible and ask for an update on the project tasks. 
 
 
 ***
 What arrangements have you agreed on for what to do if a team member is not working effectively? 
 _(E.g. if a member does not attend meetings, does not respond to communication attempts or does not complete assigned work.)_
-*if it happens repeatedly without a reasonable reason, will be reported to the appropriate authorities
+*If it happens for the first time, said member will be questioned on the next session.
+*If it happens repeatedly without a reasonable reason, he/she will be reported to the appropriate authorities.
 
 
 ***
@@ -48,6 +46,6 @@ _(List each team member's name with their currently anticipated role within the 
 
 
 ***
-What challenges do you see for this collaboration?
-
-
+What challenges do you see for this collaboration?   
+*Conflicting ideas for the website, when one member wishes his/her idea to be implemented as he/she thinks it's the best. We will require the member to explain the rationale behind his/her idea to the other members. After an explanation, if some members are still unconvinced, there will be a vote for whose idea to be implemented.   
+In the case of equal votes, th
