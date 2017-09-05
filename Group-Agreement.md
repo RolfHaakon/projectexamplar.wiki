@@ -34,8 +34,8 @@ What should a team member do if a planned meeting can’t be attended due to unf
 ***
 What arrangements have you agreed on for what to do if a team member is not working effectively? 
 _(E.g. if a member does not attend meetings, does not respond to communication attempts or does not complete assigned work.)_
-*If it happens for the first time, said member will be questioned on the next session.
-*If it happens repeatedly without a reasonable reason, he/she will be reported to the appropriate authorities.
+* If it happens for the first time, said member will be questioned on the next session.
+* If it happens repeatedly without a reasonable reason, he/she will be reported to the appropriate authorities.
 
 
 ***
@@ -47,5 +47,5 @@ _(List each team member's name with their currently anticipated role within the 
 
 ***
 What challenges do you see for this collaboration?   
-*Conflicting ideas for the website, when one member wishes his/her idea to be implemented as he/she thinks it's the best. We will require the member to explain the rationale behind his/her idea to the other members. After an explanation, if some members are still unconvinced, there will be a vote for whose idea to be implemented.   
+* Conflicting ideas for the website, when one member wishes his/her idea to be implemented as he/she thinks it's the best. We will require the member to explain the rationale behind his/her idea to the other members. After an explanation, if some members are still unconvinced, there will be a vote for whose idea to be implemented.   
 In the case of equal votes, th
