@@ -38,8 +38,8 @@ We will meet twice a week, during Tuesday's practical session and on Wednesday. 
 ***
 **What arrangements have you agreed on for what to do if a team member is not working effectively?**   
 
-_(E.g. if a member does not attend meetings, does not respond to communication attempts or does not complete assigned work.)_
-* If it happens for the first time, said member will be questioned on the next session.
+_(E.g. If a member does not attend meetings, does not respond to communication attempts or does not complete assigned work.)_
+* If it happens for the first time, said member will be questioned in the next session. (What's the matter? Are you facing any issues? Can we help?)
 * If it happens repeatedly without a reasonable reason, he/she will be reported to the appropriate authorities.
 
 
@@ -53,7 +53,10 @@ _(List each team member's name with their currently anticipated role within the 
 
 ***
 **What challenges do you see for this collaboration?**   
-* Conflicting ideas for the website, when one member wishes his/her idea to be implemented as he/she thinks it's the best. We will require the member to explain the rationale behind his/her idea to the other members. After an explanation, if some members are still unconvinced, there will be a vote for whose idea to be implemented.   
+Conflicting ideas for the website, when one member wishes his/her idea to be implemented as he/she thinks it's the best. We will require the member to explain the rationale behind his/her idea to the other members. After an explanation, if some members are still unconvinced, there will be a vote for whose idea to be implemented. Results will depend on the votes.   
+
+However, we will assign task accordingly within ourselves so **no two people** will be working on the same part of the design, unless more than one person is required for the task.   
+
+Procrastination by any of us. If a member is assigned a task, but fails to start on it. If it happens, the other members will push the person to finish it. However, if still unable to do so, a change of assigned tasks will be implemented to prevent the hindering of the progress of the project.
 
 
-In the case of equal votes, th
