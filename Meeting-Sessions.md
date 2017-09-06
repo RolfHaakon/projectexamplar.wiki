@@ -130,3 +130,124 @@
 
 **Next Meeting Time:**   
 
+***
+
+## Meeting Session 6   
+
+**Date of Meeting:**    
+
+**Start Time:**    
+
+**Finished Time:**   
+
+**Members Present:**  
+ 
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
+
+***
+
+## Meeting Session 7   
+
+**Date of Meeting:**    
+
+**Start Time:**    
+
+**Finished Time:**   
+
+**Members Present:**  
+ 
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
+
+***
+
+## Meeting Session 8   
+
+**Date of Meeting:**    
+
+**Start Time:**    
+
+**Finished Time:**   
+
+**Members Present:**  
+ 
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
+
+***
+
+## Meeting Session 9   
+
+**Date of Meeting:**    
+
+**Start Time:**    
+
+**Finished Time:**   
+
+**Members Present:**  
+ 
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
+
+***
+
+## Meeting Session 10   
+
+**Date of Meeting:**    
+
+**Start Time:**    
+
+**Finished Time:**   
+
+**Members Present:**  
+ 
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
+
+***
