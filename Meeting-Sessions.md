@@ -26,8 +26,8 @@
 
 **Next Meeting Time:** 11:00 am   
 
-
 ***
+
 ## Meeting Session 2   
 
 **Date of Meeting:** 06 September 2017   
@@ -36,9 +36,9 @@
 
 **Finished Time:**   
 
-**Members Present:** 
+**Members Present:**  
+* Arvin Kosasih
 * Toh Tse-Chuan Renard 
-* Arvin Kosasih 
 * Ong Zhen Hui  
 * Rolf Haakon Rokseth 
 
@@ -54,5 +54,79 @@
 
 **Next Meeting Time:**   
 
+***
 
+## Meeting Session 3   
+
+**Date of Meeting:** 12 September 2017   
+
+**Start Time:** 13:00 pm   
+
+**Finished Time:**   
+
+**Members Present:**  
+* Arvin Kosasih
+* Toh Tse-Chuan Renard 
+* Ong Zhen Hui  
+* Rolf Haakon Rokseth 
+
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
+
+***
+
+## Meeting Session 4   
+
+**Date of Meeting:**    
+
+**Start Time:**    
+
+**Finished Time:**   
+
+**Members Present:**  
+ 
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
+
+***
+
+## Meeting Session 5   
+
+**Date of Meeting:**    
+
+**Start Time:**    
+
+**Finished Time:**   
+
+**Members Present:**   
+
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
 
