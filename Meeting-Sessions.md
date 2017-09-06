@@ -18,9 +18,10 @@
 
 **Summary of Meeting (what has been discussed?):**   
 
-**Actions for Team members:**   
+Get to know each member of the team  
 
 **Tasks to do (Who will do what? / By when?):**   
+* Learn the basic functions of Github (All members)   
 
 **Next Meeting Date:** 06 September 2017   
 
@@ -45,14 +46,15 @@
 **Members Absent:** — NIL —   
 
 **Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+What to fill in the content for `plan.html`, and designed a flowchart.
 
 **Tasks to do (Who will do what? / By when?):**   
 
-**Next Meeting Date:**   
+Research, think and draw out the basic layout for the home/about us/artist pages by next session (All members are to do 1 layout for all 3 pages)   
 
-**Next Meeting Time:**   
+**Next Meeting Date:** 12 September 2017   
+
+**Next Meeting Time:** 13:00 pm   
 
 ***
 
@@ -72,9 +74,7 @@
 
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+**Summary of Meeting (what has been discussed?):**      
 
 **Tasks to do (Who will do what? / By when?):**   
 
@@ -96,9 +96,7 @@
  
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+**Summary of Meeting (what has been discussed?):**      
 
 **Tasks to do (Who will do what? / By when?):**   
 
@@ -120,9 +118,7 @@
 
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+**Summary of Meeting (what has been discussed?):**      
 
 **Tasks to do (Who will do what? / By when?):**   
 
@@ -144,9 +140,7 @@
  
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+**Summary of Meeting (what has been discussed?):**      
 
 **Tasks to do (Who will do what? / By when?):**   
 
@@ -168,9 +162,7 @@
  
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+**Summary of Meeting (what has been discussed?):**      
 
 **Tasks to do (Who will do what? / By when?):**   
 
@@ -192,9 +184,7 @@
  
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+**Summary of Meeting (what has been discussed?):**      
 
 **Tasks to do (Who will do what? / By when?):**   
 
@@ -216,9 +206,7 @@
  
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+**Summary of Meeting (what has been discussed?):**      
 
 **Tasks to do (Who will do what? / By when?):**   
 
@@ -240,9 +228,7 @@
  
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**   
-
-**Actions for Team members:**   
+**Summary of Meeting (what has been discussed?):**      
 
 **Tasks to do (Who will do what? / By when?):**   
 
