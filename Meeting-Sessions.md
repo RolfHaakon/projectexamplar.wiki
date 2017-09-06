@@ -4,6 +4,34 @@
 
 **Date of Meeting:** 05 September 2017   
 
+**Start Time:** 13:00 pm   
+
+**Finished Time:** 14:50 pm   
+
+**Members Present:** 
+* Toh Tse-Chuan Renard 
+* Arvin Kosasih 
+* Ong Zhen Hui  
+* Rolf Haakon Rokseth 
+
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:** 06 September 2017   
+
+**Next Meeting Time:** 11:00 am   
+
+
+***
+## Meeting Session 2   
+
+**Date of Meeting:** 06 September 2017   
+
 **Start Time:** 11:00 am   
 
 **Finished Time:**   
@@ -25,4 +53,6 @@
 **Next Meeting Date:**   
 
 **Next Meeting Time:**   
+
+
 
