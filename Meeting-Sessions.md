@@ -1,0 +1,28 @@
+# Record of meeting sessions
+
+## Meeting Session 1   
+
+**Date of Meeting:** 05 September 2017   
+
+**Start Time:** 11:00 am   
+
+**Finished Time:**   
+
+**Members Present:** 
+* Toh Tse-Chuan Renard 
+* Arvin Kosasih 
+* Ong Zhen Hui  
+* Rolf Haakon Rokseth 
+
+**Members Absent:** — NIL —   
+
+**Summary of Meeting (what has been discussed?):**   
+
+**Actions for Team members:**   
+
+**Tasks to do (Who will do what? / By when?):**   
+
+**Next Meeting Date:**   
+
+**Next Meeting Time:**   
+
