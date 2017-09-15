@@ -12,6 +12,8 @@ _(Note here anyone who was away for this first prac/meeting.)_
 * Rolf Haakon Rokseth, 8248 5904, RolfHaakon
 * Arvin kosasih, 9056 9228, DBlackfox
 * Ong Zhen Hui, 9651 5699, xKyousou
+* Sushil Selvamuthu Kumaran, 9859 5196, ItsSushil
+
 
 ***
 **What preferred methods of communication has your team decided on?**   
