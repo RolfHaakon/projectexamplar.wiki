@@ -64,7 +64,7 @@ Research, think and draw out the basic layout for the home/about us/artist pages
 
 **Start Time:** 13:00 pm   
 
-**Finished Time:**   
+**Finished Time:** 16:00 pm  
 
 **Members Present:**  
 * Arvin Kosasih
@@ -74,166 +74,66 @@ Research, think and draw out the basic layout for the home/about us/artist pages
 
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**      
+**Summary of Meeting (what has been discussed?):** We voted for a design comp to start the website on. After selecting the design comp, we assigned each of us the work to be done. Zhen Hui and Renard are tasked with creating the content for artists.html page, while Rolf and Arvin are tasked to create the navigation menu and footer for the page.      
 
 **Tasks to do (Who will do what? / By when?):**   
+* Zhen Hui & Renard — Content for artists.html    
+* Rolf & Arvin — Navigation Menu and Footer    
+**Next Meeting Date:** 19th September 2017   
 
-**Next Meeting Date:**   
-
-**Next Meeting Time:**   
+**Next Meeting Time:** 13:00 pm    
 
 ***
 
 ## Meeting Session 4   
 
-**Date of Meeting:**    
+**Date of Meeting:** 19th September 2017    
 
-**Start Time:**    
+**Start Time:** 13:00 pm    
 
-**Finished Time:**   
+**Finished Time:** 16:00pm    
 
 **Members Present:**  
- 
+* Arvin Kosasih
+* Toh Tse-Chuan Renard 
+* Ong Zhen Hui  
+* Rolf Haakon Rokseth 
+
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**      
+**Summary of Meeting (what has been discussed?):** Allocation of pages to each member to be worked on.       
 
 **Tasks to do (Who will do what? / By when?):**   
+* Zhen Hui — About us
+* Renard — Homepage
+* Arvin — Events and Bulletin
+* Rolf — Registration
+**Next Meeting Date:** 26th September 2017    
 
-**Next Meeting Date:**   
-
-**Next Meeting Time:**   
+**Next Meeting Time:** 13:00 pm     
 
 ***
 
 ## Meeting Session 5   
 
-**Date of Meeting:**    
+**Date of Meeting:** 26th September 2017     
 
-**Start Time:**    
+**Start Time:** 13:00 pm    
 
-**Finished Time:**   
+**Finished Time:** 14:50 pm   
 
 **Members Present:**   
+* Arvin Kosasih
+* Toh Tse-Chuan Renard 
+* Ong Zhen Hui  
+* Rolf Haakon Rokseth 
 
 **Members Absent:** — NIL —   
 
-**Summary of Meeting (what has been discussed?):**      
+**Summary of Meeting (what has been discussed?):** Tasked with finalising the allocated websites      
 
-**Tasks to do (Who will do what? / By when?):**   
+**Tasks to do (Who will do what? / By when?):**    
+* Each member is required to finish their websites by the end of the next day    
+**Next Meeting Date:** — NIL —   
 
-**Next Meeting Date:**   
-
-**Next Meeting Time:**   
-
-***
-
-## Meeting Session 6   
-
-**Date of Meeting:**    
-
-**Start Time:**    
-
-**Finished Time:**   
-
-**Members Present:**  
- 
-**Members Absent:** — NIL —   
-
-**Summary of Meeting (what has been discussed?):**      
-
-**Tasks to do (Who will do what? / By when?):**   
-
-**Next Meeting Date:**   
-
-**Next Meeting Time:**   
-
-***
-
-## Meeting Session 7   
-
-**Date of Meeting:**    
-
-**Start Time:**    
-
-**Finished Time:**   
-
-**Members Present:**  
- 
-**Members Absent:** — NIL —   
-
-**Summary of Meeting (what has been discussed?):**      
-
-**Tasks to do (Who will do what? / By when?):**   
-
-**Next Meeting Date:**   
-
-**Next Meeting Time:**   
-
-***
-
-## Meeting Session 8   
-
-**Date of Meeting:**    
-
-**Start Time:**    
-
-**Finished Time:**   
-
-**Members Present:**  
- 
-**Members Absent:** — NIL —   
-
-**Summary of Meeting (what has been discussed?):**      
-
-**Tasks to do (Who will do what? / By when?):**   
-
-**Next Meeting Date:**   
-
-**Next Meeting Time:**   
-
-***
-
-## Meeting Session 9   
-
-**Date of Meeting:**    
-
-**Start Time:**    
-
-**Finished Time:**   
-
-**Members Present:**  
- 
-**Members Absent:** — NIL —   
-
-**Summary of Meeting (what has been discussed?):**      
-
-**Tasks to do (Who will do what? / By when?):**   
-
-**Next Meeting Date:**   
-
-**Next Meeting Time:**   
-
-***
-
-## Meeting Session 10   
-
-**Date of Meeting:**    
-
-**Start Time:**    
-
-**Finished Time:**   
-
-**Members Present:**  
- 
-**Members Absent:** — NIL —   
-
-**Summary of Meeting (what has been discussed?):**      
-
-**Tasks to do (Who will do what? / By when?):**   
-
-**Next Meeting Date:**   
-
-**Next Meeting Time:**   
-
-***
+**Next Meeting Time:** — NIL —   
